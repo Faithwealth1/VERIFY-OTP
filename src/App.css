@@ -1,0 +1,227 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #ffffff;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 24px;
+  padding-top: 0;
+}
+
+.logo {
+  width: 153px;
+  height: 47px;
+  display: block;
+  margin-bottom: 0;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+h1 {
+  font-size: 42px;
+  font-weight: 500;
+  font-family: "DM Sans", sans-serif;
+  margin-bottom: 8px;
+  margin-top: 8px;
+  color: #111;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 15px;
+  text-align: left;
+  margin-bottom: 32px;
+  max-width: 320px;
+  width: 100%;
+}
+
+.form {
+  width: 100%;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.input-label {
+  font-size: 14px;
+  color: #444;
+  text-align: left;
+  margin-bottom: 6px;
+}
+
+.otp-container {
+  display: flex;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.otp-input {
+  width: 100%;
+  max-width: 320px;
+  height: 40px;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 10px 16px;
+  background: #C4C4C4;
+  color: #000000;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.15s;
+  letter-spacing: 4px;
+}
+
+.otp-input::placeholder {
+  letter-spacing: normal;
+}
+
+.otp-input:focus {
+  background: #C4C4C4;
+  box-shadow: none;
+}
+
+.timer {
+  font-size: 14px;
+  color: #666;
+  text-align: center;
+  margin: 0;
+  margin-top: 8px;
+}
+
+.resend {
+  font-size: 15px;
+  color: #555;
+  text-align: center;
+  margin: 0;
+  margin-top: 4px;
+}
+
+.resend-btn {
+  background: none;
+  border: none;
+  color: #ccc;
+  font-size: inherit;
+  text-decoration: underline;
+  cursor: not-allowed;
+}
+
+.resend-btn.active {
+  color: #00008b;
+  cursor: pointer;
+}
+
+.submit-btn {
+  margin-top: 12px;
+  background: #122F7B;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: 100%;
+}
+
+.submit-btn:hover {
+  background: #0f265f;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  body {
+    overflow: hidden;
+  }
+  .container {
+    width: 100%;
+    min-height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 16px;
+    align-items: center;
+  }
+
+  .logo {
+    width: 120px;
+    margin-bottom: 0;
+  }
+
+  h1 {
+    font-size: 24px;
+    margin-bottom: 8px;
+    margin-top: 8px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    margin-bottom: 24px;
+    line-height: 1.5;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .form {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .input-label {
+    font-size: 13px;
+    margin-bottom: 12px;
+  }
+
+  .otp-input {
+    width: 100%;
+    height: 40px;
+    font-size: 16px;
+    padding: 10px;
+    letter-spacing: 3px;
+  }
+
+  .timer {
+    font-size: 13px;
+    margin-top: 8px;
+  }
+
+  .resend {
+    font-size: 14px;
+    margin-top: 4px;
+  }
+
+  .submit-btn {
+    width: 100%;
+    margin-top: 16px;
+    font-size: 15px;
+    padding: 12px;
+  }
+}
